@@ -1,0 +1,8 @@
+# Compiled binary
+*.exe
+
+# Configuration with API keys
+config.json
+
+# Claude Code local settings
+.claude/
